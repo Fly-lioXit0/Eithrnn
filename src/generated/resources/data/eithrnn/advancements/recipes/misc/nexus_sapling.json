@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "eithrnn:nexus_sapling"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_vital_essence": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "eithrnn:vital_essence"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_vital_essence",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "eithrnn:nexus_sapling"
+    ]
+  },
+  "sends_telemetry_event": false
+}

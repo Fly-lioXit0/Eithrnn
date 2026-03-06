@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "eithrnn:block/eith_gate_ns"
+    },
+    "axis=z": {
+      "model": "eithrnn:block/eith_gate_ew"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "eithrnn:block/nexus_sapling"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "eithrnn:hylomori_type",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "eithrnn:hylomori_biome",
+      "lakes": false,
+      "features": false,
+      "layers": [
+        {
+          "block": "minecraft:bedrock",
+          "height": 1
+        },
+        {
+          "block": "eithrnn:konikosu",
+          "height": 5
+        }
+      ],
+      "structure_overrides": []
+    }
+  }
+}

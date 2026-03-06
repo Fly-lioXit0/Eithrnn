@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "minecraft:golden_apple"
+    },
+    "H": {
+      "item": "minecraft:honeycomb"
+    },
+    "L": {
+      "item": "minecraft:oak_leaves"
+    },
+    "S": {
+      "item": "minecraft:cherry_sapling"
+    },
+    "V": {
+      "item": "eithrnn:vital_essence"
+    }
+  },
+  "pattern": [
+    "HVH",
+    "LSL",
+    "VAV"
+  ],
+  "result": {
+    "item": "eithrnn:nexus_sapling"
+  },
+  "show_notification": true
+}

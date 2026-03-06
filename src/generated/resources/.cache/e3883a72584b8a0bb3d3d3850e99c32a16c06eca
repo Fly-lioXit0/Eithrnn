@@ -1,0 +1,8 @@
+// 1.20.1	2026-03-06T01:26:31.2278827	Block States: eithrnn
+90d860bbacfb1f7214258c120a83dbc33c33625c assets/eithrnn/blockstates/eith_gate.json
+d84aa0b17f8ffd319c4e51487df70b29739b7cd5 assets/eithrnn/blockstates/konikosu.json
+3ad65d5a1a38289f0d4ef498084923bc0dcc5228 assets/eithrnn/blockstates/nexus_sapling.json
+669c3e0934196a0e28ede69e7e92cbe6fb11b830 assets/eithrnn/models/block/eith_gate_ew.json
+dce2ee8ffd15b8424bf44dadbec8490b8e94d688 assets/eithrnn/models/block/eith_gate_ns.json
+5128e6c9cec1290d4a5f761fa32ae46813f80fa6 assets/eithrnn/models/block/konikosu.json
+a7fb8a135ca0d388c96c0ee57c8fb4cf60a5ec52 assets/eithrnn/models/block/nexus_sapling.json
